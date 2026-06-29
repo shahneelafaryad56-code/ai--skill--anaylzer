@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Skill Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h2>🤖 AI Skill Analyzer</h2>
+        <input type="text" id="name" placeholder="Enter Your Name">
+        <input type="text" id="field" placeholder="Target Field (e.g., Frontend, DevOps)">
+        <textarea id="txt" placeholder="Paste your skills or resume text here..."></textarea>
+        <button onclick="analyze()">Analyze Profile</button>
+        
+        <div id="out" style="display:none; margin-top:15px; text-align:left;">
+            <p><strong>Candidate:</strong> <span id="outName"></span></p>
+            <p><strong>Domain Field:</strong> <span id="outField"></span></p>
+            <h4>Match Score: <span id="score">0%</span></h4>
+            <div id="skills"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
